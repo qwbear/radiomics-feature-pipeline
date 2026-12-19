@@ -1,0 +1,4 @@
+figures/_check.png
+__pycache__/
+*.pyc
+.pytest_cache/
